@@ -52,7 +52,7 @@
     "jest-image-snapshot": "^6.5.2",
     "jsdom": "^31.0.0",
     "picomatch": "^4.0.4",
-    "rollup": "^4.59.0",
+    "rollup": "^5.0.0",
     "sharp": "^0.35.3",
     "tslib": "^2.6.1",
     "typescript": "^5.1.6",
